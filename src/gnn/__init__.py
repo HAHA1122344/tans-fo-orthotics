@@ -1,0 +1,3 @@
+"""
+GNN surrogate package initialization.
+"""
